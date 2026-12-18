@@ -1,0 +1,103 @@
+model_name,task_name,trained_on_this_dataset
+CatBoost,entsoe_1H,False
+CatBoost,epf_de,False
+CatBoost,epf_np,False
+CatBoost,kdd_cup_2022_1D,False
+CatBoost,proenfo_gfc14,False
+CatBoost,solar_with_weather_1H,False
+Chronos-2,entsoe_1H,False
+Chronos-2,epf_de,False
+Chronos-2,epf_np,False
+Chronos-2,kdd_cup_2022_1D,False
+Chronos-2,proenfo_gfc14,False
+Chronos-2,solar_with_weather_1H,False
+Chronos-3 (Base),entsoe_1H,False
+Chronos-3 (Base),epf_de,False
+Chronos-3 (Base),epf_np,False
+Chronos-3 (Base),kdd_cup_2022_1D,False
+Chronos-3 (Base),proenfo_gfc14,False
+Chronos-3 (Base),solar_with_weather_1H,False
+Chronos-3 (Large),entsoe_1H,False
+Chronos-3 (Large),epf_de,False
+Chronos-3 (Large),epf_np,False
+Chronos-3 (Large),kdd_cup_2022_1D,False
+Chronos-3 (Large),proenfo_gfc14,False
+Chronos-3 (Large),solar_with_weather_1H,False
+Chronos-3 (Mini),entsoe_1H,False
+Chronos-3 (Mini),epf_de,False
+Chronos-3 (Mini),epf_np,False
+Chronos-3 (Mini),kdd_cup_2022_1D,False
+Chronos-3 (Mini),proenfo_gfc14,False
+Chronos-3 (Mini),solar_with_weather_1H,False
+Chronos-3 (Small),entsoe_1H,False
+Chronos-3 (Small),epf_de,False
+Chronos-3 (Small),epf_np,False
+Chronos-3 (Small),kdd_cup_2022_1D,False
+Chronos-3 (Small),proenfo_gfc14,False
+Chronos-3 (Small),solar_with_weather_1H,False
+Chronos-3 (Tiny),entsoe_1H,False
+Chronos-3 (Tiny),epf_de,False
+Chronos-3 (Tiny),epf_np,False
+Chronos-3 (Tiny),kdd_cup_2022_1D,False
+Chronos-3 (Tiny),proenfo_gfc14,False
+Chronos-3 (Tiny),solar_with_weather_1H,False
+DeepAR,entsoe_1H,False
+DeepAR,epf_de,False
+DeepAR,epf_np,False
+DeepAR,kdd_cup_2022_1D,False
+DeepAR,proenfo_gfc14,False
+DeepAR,solar_with_weather_1H,False
+LightGBM,entsoe_1H,False
+LightGBM,epf_de,False
+LightGBM,epf_np,False
+LightGBM,kdd_cup_2022_1D,False
+LightGBM,proenfo_gfc14,False
+LightGBM,solar_with_weather_1H,False
+PatchTST,entsoe_1H,False
+PatchTST,epf_de,False
+PatchTST,epf_np,False
+PatchTST,kdd_cup_2022_1D,False
+PatchTST,proenfo_gfc14,False
+PatchTST,solar_with_weather_1H,False
+Seasonal Naive,entsoe_1H,False
+Seasonal Naive,epf_de,False
+Seasonal Naive,epf_np,False
+Seasonal Naive,kdd_cup_2022_1D,False
+Seasonal Naive,proenfo_gfc14,False
+Seasonal Naive,solar_with_weather_1H,False
+TFT,entsoe_1H,False
+TFT,epf_de,False
+TFT,epf_np,False
+TFT,kdd_cup_2022_1D,False
+TFT,proenfo_gfc14,False
+TFT,solar_with_weather_1H,False
+TabPFN-TS-3,entsoe_1H,False
+TabPFN-TS-3,epf_de,False
+TabPFN-TS-3,epf_np,False
+TabPFN-TS-3,kdd_cup_2022_1D,False
+TabPFN-TS-3,proenfo_gfc14,False
+TabPFN-TS-3,solar_with_weather_1H,False
+TiRex-2,entsoe_1H,False
+TiRex-2,epf_de,False
+TiRex-2,epf_np,False
+TiRex-2,kdd_cup_2022_1D,False
+TiRex-2,proenfo_gfc14,False
+TiRex-2,solar_with_weather_1H,False
+TimesFM-2.5,entsoe_1H,False
+TimesFM-2.5,epf_de,False
+TimesFM-2.5,epf_np,False
+TimesFM-2.5,kdd_cup_2022_1D,False
+TimesFM-2.5,proenfo_gfc14,True
+TimesFM-2.5,solar_with_weather_1H,False
+Timestral-209M,entsoe_1H,False
+Timestral-209M,epf_de,False
+Timestral-209M,epf_np,False
+Timestral-209M,kdd_cup_2022_1D,False
+Timestral-209M,proenfo_gfc14,False
+Timestral-209M,solar_with_weather_1H,False
+Timestral-28M,entsoe_1H,False
+Timestral-28M,epf_de,False
+Timestral-28M,epf_np,False
+Timestral-28M,kdd_cup_2022_1D,False
+Timestral-28M,proenfo_gfc14,False
+Timestral-28M,solar_with_weather_1H,False
