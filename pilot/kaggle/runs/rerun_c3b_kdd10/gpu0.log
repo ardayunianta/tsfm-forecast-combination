@@ -1,0 +1,9 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/544 [00:00<?, ?it/s]
+Loading weights:  30%|██▉       | 162/544 [00:00<00:00, 1614.21it/s]
+Loading weights:  60%|█████▉    | 324/544 [00:00<00:00, 1546.44it/s]
+Loading weights:  88%|████████▊ | 480/544 [00:00<00:00, 1552.37it/s]
+Loading weights: 100%|██████████| 544/544 [00:00<00:00, 1430.86it/s]
+[chronos-3-base] loaded on cuda in 7.0s
+[chronos-3-base] kdd_cup_2022_10T: 10 windows, inference 5873.3s, wall 5889.0s, SQL 0.4409 (published 0.4409)
