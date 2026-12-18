@@ -1,0 +1,223 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/544 [00:00<?, ?it/s]
+Loading weights:  24%|██▍       | 130/544 [00:00<00:00, 1299.14it/s]
+Loading weights:  51%|█████     | 276/544 [00:00<00:00, 1382.54it/s]
+Loading weights:  77%|███████▋  | 419/544 [00:00<00:00, 1393.06it/s]
+Loading weights: 100%|██████████| 544/544 [00:00<00:00, 1249.61it/s]
+[chronos-3-base] loaded on cuda in 7.4s
+[chronos-3-base] entsoe_15T: 20 windows, inference 200.3s, wall 205.5s, SQL 0.5154 (published 0.5155)
+[chronos-3-base] entsoe_30T: 20 windows, inference 209.8s, wall 214.9s, SQL 0.2793 (published 0.2793)
+[chronos-3-base] epf_be: 20 windows, inference 29.0s, wall 32.3s, SQL 0.4891 (published 0.4891)
+[chronos-3-base] epf_fr: 20 windows, inference 29.1s, wall 32.0s, SQL 0.3293 (published 0.3293)
+[chronos-3-base] epf_pjm: 20 windows, inference 28.8s, wall 31.7s, SQL 0.3428 (published 0.3429)
+[chronos-3-base] proenfo_gfc12: 10 windows, inference 97.0s, wall 99.6s, SQL 0.3019 (published 0.3018)
+[chronos-3-base] proenfo_gfc17: 20 windows, inference 61.0s, wall 64.1s, SQL 0.2596 (published 0.2596)
+[chronos-3-base] solar_with_weather_15T: 20 windows, inference 45.3s, wall 49.0s, SQL 0.5775 (published 0.5774)
+[chronos-3-base] uci_air_quality_1H: 20 windows, inference 13.3s, wall 18.4s, SQL 0.6696 (published 0.6697)
+[chronos-3-base] uci_air_quality_1D: 11 windows, inference 2.6s, wall 6.1s, SQL 0.9835 (published 0.9836)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  64%|██████▍   | 109/170 [00:00<00:00, 1085.78it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1081.00it/s]
+[chronos-2] loaded on cuda in 6.7s
+[chronos-2] entsoe_15T: 20 windows, inference 25.2s, wall 30.3s, SQL 0.4540 (published 0.4540)
+[chronos-2] entsoe_30T: 20 windows, inference 22.4s, wall 25.9s, SQL 0.4336 (published 0.4336)
+[chronos-2] epf_be: 20 windows, inference 3.4s, wall 6.0s, SQL 0.5033 (published 0.5033)
+[chronos-2] epf_fr: 20 windows, inference 3.3s, wall 6.1s, SQL 0.3618 (published 0.3618)
+[chronos-2] epf_pjm: 20 windows, inference 3.4s, wall 5.8s, SQL 0.3816 (published 0.3816)
+[chronos-2] proenfo_gfc12: 10 windows, inference 10.6s, wall 13.1s, SQL 0.6485 (published 0.6485)
+[chronos-2] proenfo_gfc17: 20 windows, inference 14.5s, wall 17.0s, SQL 0.4849 (published 0.4849)
+[chronos-2] solar_with_weather_15T: 20 windows, inference 9.9s, wall 13.2s, SQL 0.6769 (published 0.6769)
+[chronos-2] uci_air_quality_1H: 20 windows, inference 6.1s, wall 10.7s, SQL 0.7983 (published 0.7983)
+[chronos-2] uci_air_quality_1D: 11 windows, inference 0.5s, wall 3.6s, SQL 1.0461 (published 1.0461)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/304 [00:00<?, ?it/s]
+Loading weights:  58%|█████▊    | 175/304 [00:00<00:00, 1740.53it/s]
+Loading weights: 100%|██████████| 304/304 [00:00<00:00, 1514.31it/s]
+[chronos-3-small] loaded on cuda in 6.8s
+[chronos-3-small] entsoe_15T: 20 windows, inference 75.3s, wall 80.3s, SQL 0.4487 (published 0.4487)
+[chronos-3-small] entsoe_30T: 20 windows, inference 73.5s, wall 77.0s, SQL 0.2995 (published 0.2994)
+[chronos-3-small] epf_be: 20 windows, inference 10.3s, wall 12.8s, SQL 0.4755 (published 0.4755)
+[chronos-3-small] epf_fr: 20 windows, inference 10.4s, wall 13.3s, SQL 0.3178 (published 0.3178)
+[chronos-3-small] epf_pjm: 20 windows, inference 10.5s, wall 12.9s, SQL 0.3720 (published 0.3720)
+[chronos-3-small] proenfo_gfc12: 10 windows, inference 34.2s, wall 36.6s, SQL 0.3347 (published 0.3347)
+[chronos-3-small] proenfo_gfc17: 20 windows, inference 21.3s, wall 23.8s, SQL 0.2771 (published 0.2771)
+[chronos-3-small] solar_with_weather_15T: 20 windows, inference 16.1s, wall 19.5s, SQL 0.5983 (published 0.5983)
+[chronos-3-small] uci_air_quality_1H: 20 windows, inference 5.0s, wall 10.7s, SQL 0.6870 (published 0.6870)
+[chronos-3-small] uci_air_quality_1D: 11 windows, inference 1.5s, wall 4.8s, SQL 1.0066 (published 1.0066)
+
+Loading weights:   0%|          | 0/544 [00:00<?, ?it/s]
+Loading weights:  27%|██▋       | 146/544 [00:00<00:00, 1454.16it/s]
+Loading weights:  54%|█████▎    | 292/544 [00:00<00:00, 1381.85it/s]
+Loading weights:  79%|███████▉  | 431/544 [00:00<00:00, 1306.79it/s]
+Loading weights: 100%|██████████| 544/544 [00:00<00:00, 1200.99it/s]
+[chronos-3-base] loaded on cuda in 7.0s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[chronos-3-base] kdd_cup_2022_30T: 10 windows, inference 1746.0s, wall 1753.1s, SQL 0.4342 (published 0.4342)
+
+Loading weights:   0%|          | 0/304 [00:00<?, ?it/s]
+Loading weights:  62%|██████▎   | 190/304 [00:00<00:00, 1892.08it/s]
+Loading weights: 100%|██████████| 304/304 [00:00<00:00, 1610.56it/s]
+[chronos-3-small] loaded on cuda in 7.0s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[chronos-3-small] kdd_cup_2022_30T: 10 windows, inference 595.7s, wall 601.0s, SQL 0.4361 (published 0.4361)
+
+Loading weights:   0%|          | 0/544 [00:00<?, ?it/s]
+Loading weights:  25%|██▌       | 137/544 [00:00<00:00, 1367.69it/s]
+Loading weights:  52%|█████▏    | 285/544 [00:00<00:00, 1433.54it/s]
+Loading weights:  80%|████████  | 436/544 [00:00<00:00, 1452.09it/s]
+Loading weights: 100%|██████████| 544/544 [00:00<00:00, 1328.98it/s]
+[chronos-3-base] loaded on cuda in 6.9s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "/kaggle/working/gpu0/scripts/run_forecasts.py", line 115, in <module>
+    main()
+    ~~~~^^
+  File "/kaggle/working/gpu0/scripts/run_forecasts.py", line 86, in main
+    predictions, inference_s = forecaster.predict(task)
+                               ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/kaggle/working/gpu0/src/tsfm_pilot/models.py", line 165, in predict
+    return self._impl.predict_fev(grid_task, batch_size=self.batch_size, cross_learning=True)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/pipeline.py", line 990, in predict_fev
+    forecast_df = self.predict_df(
+        past_df,
+    ...<8 lines>...
+        **kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/pipeline.py", line 896, in predict_df
+    quantiles, mean = self.predict_quantiles(
+                      ~~~~~~~~~~~~~~~~~~~~~~^
+        inputs=prepared,
+        ^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        **predict_kwargs,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/pipeline.py", line 703, in predict_quantiles
+    predictions = self.predict(
+        inputs,
+    ...<3 lines>...
+        **predict_kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/pipeline.py", line 301, in predict
+    predictions = self._forecast(
+        prepared,
+    ...<14 lines>...
+        aggregation_mask=aggregation_mask,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/pipeline.py", line 429, in _forecast
+    prediction = forecast(context, group_ids, future_covariates, upsampled, is_target)
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/pipeline.py", line 420, in forecast
+    prediction = predict(1)
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/pipeline.py", line 411, in predict
+    return sign * self._predict_upsampled(
+                  ~~~~~~~~~~~~~~~~~~~~~~~^
+        context=sign * context,
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        **predict_kwargs,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/pipeline.py", line 488, in _predict_upsampled
+    return self._predict_batch(
+           ~~~~~~~~~~~~~~~~~~~^
+        context=context,
+        ^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **predict_kwargs,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/pipeline.py", line 538, in _predict_batch
+    prediction = self._predict_step(
+        context,
+    ...<5 lines>...
+        aggregation_mask=aggregation_mask,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/pipeline.py", line 631, in _predict_step
+    output = self.model(
+        context=context,
+    ...<4 lines>...
+        text=text,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/model.py", line 569, in forward
+    hidden_states, embedding = self.encode(
+                               ~~~~~~~~~~~^
+        context,
+        ^^^^^^^^
+    ...<9 lines>...
+        num_output_positions=num_output_patches,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/model.py", line 643, in encode
+    hidden_states = self.encoder(
+        inputs_embeds,
+    ...<7 lines>...
+        singleton_groups=singleton_groups,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/model.py", line 142, in forward
+    hidden_states = block(
+        hidden_states,
+    ...<8 lines>...
+        angles_from_input=last,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/model.py", line 98, in forward
+    return feed_forward(hidden_states)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/layers.py", line 462, in forward
+    return hidden_states + self.dropout(self.mlp(self.layer_norm(hidden_states)))
+                                        ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/chronos/chronos3/layers.py", line 451, in forward
+    return self.wo(self.dropout(nn.functional.silu(self.wi(hidden_states))))
+                                ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/functional.py", line 2397, in silu
+    return torch._C._nn.silu(input)
+           ~~~~~~~~~~~~~~~~~^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.03 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.32 GiB is free. Including non-PyTorch memory, this process has 13.24 GiB memory in use. Of the allocated memory 8.69 GiB is allocated by PyTorch, and 4.42 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  69%|██████▉   | 117/170 [00:00<00:00, 1166.31it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1155.38it/s]
+[chronos-2] loaded on cuda in 6.6s
+[chronos-2] kdd_cup_2022_10T: 10 windows, inference 589.6s, wall 601.7s, SQL 0.4241 (published 0.4251)
+
+Loading weights:   0%|          | 0/304 [00:00<?, ?it/s]
+Loading weights:  62%|██████▏   | 189/304 [00:00<00:00, 1877.51it/s]
+Loading weights: 100%|██████████| 304/304 [00:00<00:00, 1630.21it/s]
+[chronos-3-small] loaded on cuda in 6.6s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[chronos-3-small] kdd_cup_2022_10T: 10 windows, inference 2008.5s, wall 2020.4s, SQL 0.4328 (published 0.4328)

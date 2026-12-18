@@ -1,0 +1,27 @@
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 852.93it/s]
+[timestral-209m] loaded on cuda in 3.2s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[timestral-209m] entsoe_15T: 20 windows, inference 366.8s, wall 373.0s, SQL 0.4445 (published 0.4445)
+[timestral-209m] entsoe_30T: 20 windows, inference 367.5s, wall 370.9s, SQL 0.4205 (published 0.4205)
+[timestral-209m] epf_be: 20 windows, inference 45.1s, wall 47.4s, SQL 0.4746 (published 0.4746)
+[timestral-209m] epf_fr: 20 windows, inference 44.5s, wall 46.6s, SQL 0.3122 (published 0.3122)
+[timestral-209m] epf_pjm: 20 windows, inference 44.8s, wall 46.9s, SQL 0.3653 (published 0.3653)
+[timestral-209m] proenfo_gfc12: 10 windows, inference 170.4s, wall 172.5s, SQL 0.4965 (published 0.4965)
+[timestral-209m] proenfo_gfc17: 20 windows, inference 105.8s, wall 107.9s, SQL 0.3303 (published 0.3303)
+[timestral-209m] solar_with_weather_15T: 20 windows, inference 160.4s, wall 163.5s, SQL 0.5896 (published 0.5896)
+[timestral-209m] uci_air_quality_1H: 20 windows, inference 23.7s, wall 27.4s, SQL 0.7208 (published 0.7208)
+[timestral-209m] uci_air_quality_1D: 11 windows, inference 0.7s, wall 3.1s, SQL 1.0678 (published 1.0678)
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 761.56it/s]
+[timestral-209m] loaded on cuda in 2.8s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[timestral-209m] kdd_cup_2022_30T: 10 windows, inference 2920.3s, wall 2930.3s, SQL 0.4198 (published 0.4198)
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 750.66it/s]
+[timestral-209m] loaded on cuda in 2.7s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[timestral-209m] kdd_cup_2022_10T: 10 windows, inference 10439.8s, wall 10468.0s, SQL 0.4428 (published 0.4428)
