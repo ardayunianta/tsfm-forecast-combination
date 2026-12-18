@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tsfm-pilot"
+version = "0.1.0"
+description = "Pilot: do parameter-matched ensembles of covariate-aware time-series foundation models beat a single Chronos-3, and does conformal wrapping restore coverage?"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
