@@ -1,0 +1,13 @@
+== timestral-209m entsoe_1H
+[timestral-209m] loaded on mps in 1.4s
+[timestral-209m] entsoe_1H: 20 windows, inference 396.2s, wall 400.9s, SQL 0.2983 (published 0.2983)
+          4769024136  peak memory footprint
+== chronos-3-base epf_de
+[chronos-3-base] loaded on mps in 4.5s
+[chronos-3-base] epf_de: 20 windows, inference 146.0s, wall 151.4s, SQL 0.4206 (published 0.4206)
+          3750234560  peak memory footprint
+== chronos-3-base entsoe_1H
+[chronos-3-base] loaded on mps in 2.7s
+[chronos-3-base] entsoe_1H: 20 windows, inference 845.6s, wall 850.5s, SQL 0.2433 (published 0.2433)
+          8845019776  peak memory footprint
+exit 0

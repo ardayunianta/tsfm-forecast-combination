@@ -1,0 +1,14 @@
+[lightgbm-q] loaded on cpu in 0.0s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[lightgbm-q] entsoe_15T: 20 windows, inference 787.6s, wall 787.6s, SQL 0.4900 (published n/a)
+[lightgbm-q] entsoe_30T: 20 windows, inference 592.2s, wall 592.2s, SQL 0.5423 (published n/a)
+[lightgbm-q] epf_be: 20 windows, inference 334.4s, wall 334.4s, SQL 0.5365 (published n/a)
+[lightgbm-q] epf_fr: 20 windows, inference 325.2s, wall 325.2s, SQL 0.4264 (published n/a)
+[lightgbm-q] epf_pjm: 20 windows, inference 323.6s, wall 323.6s, SQL 0.4002 (published n/a)
+[lightgbm-q] proenfo_gfc12: 10 windows, inference 279.8s, wall 279.8s, SQL 1.1157 (published n/a)
+[lightgbm-q] proenfo_gfc17: 20 windows, inference 544.0s, wall 544.0s, SQL 1.1463 (published n/a)
+[lightgbm-q] solar_with_weather_15T: 20 windows, inference 411.1s, wall 411.1s, SQL 0.7168 (published n/a)
+[lightgbm-q] uci_air_quality_1H: 20 windows, inference 521.3s, wall 521.3s, SQL 0.9995 (published n/a)
+[lightgbm-q] uci_air_quality_1D: 11 windows, inference 155.4s, wall 155.4s, SQL 1.3612 (published n/a)
+[lightgbm-q] kdd_cup_2022_30T: 10 windows, inference 294.0s, wall 294.0s, SQL 0.6690 (published n/a)
+[lightgbm-q] kdd_cup_2022_10T: 10 windows, inference 373.9s, wall 373.9s, SQL 0.7066 (published n/a)

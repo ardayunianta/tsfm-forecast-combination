@@ -1,0 +1,7 @@
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1930.63it/s]
+[timestral-209m] loaded on mps in 2.9s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[timestral-209m] epf_de: 20 windows, inference 49.3s, wall 54.6s, SQL 0.4805 (published 0.4805)
+exit 0

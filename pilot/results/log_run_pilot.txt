@@ -1,0 +1,103 @@
+=== pilot run started 2026-12-16T11:46:49Z tasks=pilot
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Fetching 4 files:  75%|███████▌  | 3/4 [00:00<00:00,  8.64it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00,  6.59it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00,  6.95it/s]
+chronos-2: ready in 1s at <home>/.cache/huggingface/hub/models--amazon--chronos-2/snapshots/29ec3766d36d6f73f0696f85560a422f50e8498c
+
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
+Fetching 5 files:  60%|██████    | 3/5 [00:00<00:00,  6.49it/s]
+Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00,  8.25it/s]
+Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00,  7.85it/s]
+chronos-3-small: ready in 1s at <home>/.cache/huggingface/hub/models--amazon--chronos-3-small/snapshots/807c03969daac1d7048aa2af2b7dadcee11d4747
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 1799.49it/s]
+timestral-209m: ready in 0s at <home>/.cache/huggingface/hub/models--mistralai--Timestral-209M/snapshots/9874d252ab0aae16f7f7c999f98f98d6ad7d8365
+
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
+Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 1761.87it/s]
+chronos-3-base: ready in 0s at <home>/.cache/huggingface/hub/models--amazon--chronos-3-base/snapshots/82143e8cca0640097599f53020829e66423e1f20
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[chronos-2] loaded on mps in 4.3s
+[chronos-2] entsoe_1H: cached, skipping
+[chronos-2] epf_de: cached, skipping
+[chronos-2] epf_np: 20 windows, inference 4.7s, wall 9.7s, SQL 0.6581 (published 0.6581)
+[chronos-2] proenfo_gfc14: 20 windows, inference 3.8s, wall 6.7s, SQL 0.4301 (published 0.4301)
+[chronos-2] solar_with_weather_1H: 20 windows, inference 11.0s, wall 14.1s, SQL 0.7673 (published 0.7673)
+[chronos-2] kdd_cup_2022_30T: 10 windows, inference 667.8s, wall 671.5s, SQL 0.4380 (published 0.4389)
+[chronos-3-small] loaded on mps in 3.3s
+[chronos-3-small] entsoe_1H: cached, skipping
+[chronos-3-small] epf_de: cached, skipping
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[chronos-3-small] epf_np: 20 windows, inference 46.1s, wall 50.5s, SQL 0.5486 (published 0.5486)
+[chronos-3-small] proenfo_gfc14: 20 windows, inference 17.6s, wall 20.0s, SQL 0.2502 (published 0.2502)
+[chronos-3-small] solar_with_weather_1H: 20 windows, inference 61.0s, wall 66.5s, SQL 0.6438 (published 0.6436)
+/opt/miniconda3/lib/python3.13/multiprocessing/resource_tracker.py:301: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-cf3p5p46'}
+=== pilot run started 2026-12-16T12:27:05Z tasks=pilot
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 4097.00it/s]
+chronos-2: ready in 1s at <home>/.cache/huggingface/hub/models--amazon--chronos-2/snapshots/29ec3766d36d6f73f0696f85560a422f50e8498c
+
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
+Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 4295.68it/s]
+chronos-3-small: ready in 0s at <home>/.cache/huggingface/hub/models--amazon--chronos-3-small/snapshots/807c03969daac1d7048aa2af2b7dadcee11d4747
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 4567.30it/s]
+timestral-209m: ready in 0s at <home>/.cache/huggingface/hub/models--mistralai--Timestral-209M/snapshots/9874d252ab0aae16f7f7c999f98f98d6ad7d8365
+
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
+Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 4784.74it/s]
+chronos-3-base: ready in 0s at <home>/.cache/huggingface/hub/models--amazon--chronos-3-base/snapshots/82143e8cca0640097599f53020829e66423e1f20
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[chronos-2] loaded on mps in 3.8s
+[chronos-2] entsoe_1H: cached, skipping
+[chronos-2] epf_de: cached, skipping
+[chronos-2] epf_np: cached, skipping
+[chronos-2] proenfo_gfc14: cached, skipping
+[chronos-2] solar_with_weather_1H: cached, skipping
+[chronos-2] kdd_cup_2022_1D: 10 windows, inference 17.3s, wall 22.0s, SQL 0.7034 (published 0.7035)
+[chronos-3-small] loaded on mps in 2.9s
+[chronos-3-small] entsoe_1H: cached, skipping
+[chronos-3-small] epf_de: cached, skipping
+[chronos-3-small] epf_np: cached, skipping
+[chronos-3-small] proenfo_gfc14: cached, skipping
+[chronos-3-small] solar_with_weather_1H: cached, skipping
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[chronos-3-small] kdd_cup_2022_1D: 10 windows, inference 143.0s, wall 148.0s, SQL 0.6987 (published 0.6987)
+[timestral-209m] loaded on mps in 2.3s
+[timestral-209m] entsoe_1H: cached, skipping
+[timestral-209m] epf_de: cached, skipping
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[timestral-209m] epf_np: 20 windows, inference 49.5s, wall 54.7s, SQL 0.5372 (published 0.5372)
+[timestral-209m] proenfo_gfc14: 20 windows, inference 15.3s, wall 18.6s, SQL 0.2707 (published 0.2707)
+[timestral-209m] solar_with_weather_1H: 20 windows, inference 166.4s, wall 169.3s, SQL 0.6763 (published 0.6763)
+[timestral-209m] kdd_cup_2022_1D: 10 windows, inference 319.7s, wall 322.6s, SQL 0.6908 (published 0.6908)
+[chronos-3-base] loaded on mps in 4.5s
+[chronos-3-base] entsoe_1H: cached, skipping
+[chronos-3-base] epf_de: cached, skipping
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[chronos-3-base] epf_np: 20 windows, inference 148.1s, wall 152.5s, SQL 0.5403 (published 0.5405)
+[chronos-3-base] proenfo_gfc14: 20 windows, inference 49.0s, wall 52.1s, SQL 0.2413 (published 0.2413)
+[chronos-3-base] solar_with_weather_1H: 20 windows, inference 187.3s, wall 190.5s, SQL 0.6439 (published 0.6439)
+[chronos-3-base] kdd_cup_2022_1D: 10 windows, inference 432.3s, wall 438.8s, SQL 0.7001 (published 0.7001)
+[lightgbm-q] loaded on cpu in 0.0s
+[lightgbm-q] entsoe_1H: cached, skipping
+[lightgbm-q] epf_de: cached, skipping
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[lightgbm-q] epf_np: 20 windows, inference 319.5s, wall 319.5s, SQL 0.8446 (published n/a)
+[lightgbm-q] proenfo_gfc14: 20 windows, inference 434.0s, wall 434.0s, SQL 0.5191 (published n/a)
+[lightgbm-q] solar_with_weather_1H: 20 windows, inference 529.2s, wall 529.2s, SQL 0.7356 (published n/a)
+[lightgbm-q] kdd_cup_2022_1D: 10 windows, inference 426.1s, wall 426.2s, SQL 0.8008 (published n/a)
+entsoe_1H: done
+epf_de: done
+epf_np: done
+proenfo_gfc14: done
+solar_with_weather_1H: done
+kdd_cup_2022_1D: done
+wrote <project>/pilot/results/summary.md
+=== pilot run finished 2026-12-16T13:23:59Z

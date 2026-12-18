@@ -1,0 +1,7 @@
+
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
+Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 1697.27it/s]
+timestral-209m: resuming from 335 MB
+timestral-209m: attempt 1, 837 of 837 MB
+timestral-209m: verified and installed (837 MB, sha256 1456effb9927...)
+exit 0

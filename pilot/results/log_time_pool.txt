@@ -1,0 +1,7 @@
+[chronos-3-small] loaded on mps in 2.8s
+[chronos-3-small] epf_de: cached, skipping
+[chronos-3-small] entsoe_1H: 20 windows, inference 280.1s, wall 285.7s, SQL 0.2614 (published 0.2614)
+[chronos-2] loaded on mps in 4.7s
+[chronos-2] epf_de: 20 windows, inference 4.9s, wall 12.4s, SQL 0.4911 (published 0.4911)
+[chronos-2] entsoe_1H: 20 windows, inference 23.4s, wall 26.4s, SQL 0.4293 (published 0.4293)
+exit 143

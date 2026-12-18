@@ -1,0 +1,21 @@
+entsoe_15T: done
+entsoe_30T: done
+entsoe_1H: done
+epf_be: done
+epf_de: done
+epf_fr: done
+epf_np: done
+epf_pjm: done
+proenfo_gfc12: done
+proenfo_gfc14: done
+proenfo_gfc17: done
+solar_with_weather_15T: done
+solar_with_weather_1H: done
+<project>/pilot/src/tsfm_pilot/conformal.py:131: RuntimeWarning: Mean of empty slice
+  err = np.nanmean(_as_rows(miss), axis=0)  # [H]
+kdd_cup_2022_10T: done
+kdd_cup_2022_30T: done
+kdd_cup_2022_1D: done
+uci_air_quality_1H: done
+uci_air_quality_1D: done
+wrote results/full18/summary.md

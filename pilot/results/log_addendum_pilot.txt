@@ -1,0 +1,43 @@
+entsoe_1H
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'entsoe_1H' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/entsoe_1H/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:07:48 2026).
+  entsoe_1H: combiners done (22s)
+  entsoe_1H: A1-A3 done (23s)
+  entsoe_1H: A4-A5 done (26s)
+  entsoe_1H: A8 done (26s)
+epf_de
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'epf_de' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/epf_de/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:04:25 2026).
+  epf_de: combiners done (2s)
+  epf_de: A1-A3 done (2s)
+  epf_de: A4-A5 done (6s)
+  epf_de: A8 done (6s)
+epf_np
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'epf_np' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/epf_np/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:07:55 2026).
+  epf_np: combiners done (1s)
+  epf_np: A1-A3 done (2s)
+  epf_np: A4-A5 done (7s)
+  epf_np: A8 done (7s)
+proenfo_gfc14
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'proenfo_gfc14' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/proenfo_gfc14/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:08:01 2026).
+  proenfo_gfc14: combiners done (4s)
+  proenfo_gfc14: A1-A3 done (4s)
+  proenfo_gfc14: A4-A5 done (12s)
+  proenfo_gfc14: A8 done (12s)
+solar_with_weather_1H
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'solar_with_weather_1H' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/solar_with_weather_1H/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:08:09 2026).
+  solar_with_weather_1H: combiners done (1s)
+  solar_with_weather_1H: A1-A3 done (2s)
+  solar_with_weather_1H: A4-A5 done (6s)
+  solar_with_weather_1H: A8 done (6s)
+kdd_cup_2022_1D
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'kdd_cup_2022_1D' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/kdd_cup_2022_1D/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:14:41 2026).
+  kdd_cup_2022_1D: combiners done (10s)
+  kdd_cup_2022_1D: A1-A3 done (10s)
+  kdd_cup_2022_1D: A4-A5 done (12s)
+  kdd_cup_2022_1D: A8 done (12s)
+wrote <project>/pilot/results/addendum_pilot

@@ -1,0 +1,49 @@
+environment: {"python": "3.13.5", "epftoolbox_commit": "47d6e0629f65ebd19d3c12cb5689dbad0c2ea078", "statsforecast": "2.1.1", "statsmodels": "0.15.0", "scikit-learn": "1.10.0", "numpy": "2.5.5", "pandas": "2.3.3", "scipy": "1.18.1", "fev": "0.11.0", "epftoolbox": "1.0"}
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'entsoe_1H' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/entsoe_1H/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:07:48 2026).
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'entsoe_1H' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/entsoe_1H/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:07:48 2026).
+[autoets] entsoe_1H: periods [[24, 168]], 120 series-windows, 0 fallbacks, 0 imputed, 547s, SQL 1.0187, MASE 1.1682
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'entsoe_1H' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/entsoe_1H/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:07:48 2026).
+[mstl] entsoe_1H: periods [[24, 168]], 120 series-windows, 0 fallbacks, 0 imputed, 149s, SQL 0.6630, MASE 0.6515
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'epf_de' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/epf_de/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:04:25 2026).
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'epf_de' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/epf_de/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:04:25 2026).
+[autoets] epf_de: periods [[24, 168]], 20 series-windows, 0 fallbacks, 0 imputed, 42s, SQL 1.3946, MASE 1.7417
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'epf_de' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/epf_de/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:04:25 2026).
+[mstl] epf_de: periods [[24, 168]], 20 series-windows, 0 fallbacks, 0 imputed, 31s, SQL 1.1211, MASE 1.4036
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'epf_np' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/epf_np/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:07:55 2026).
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'epf_np' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/epf_np/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:07:55 2026).
+[autoets] epf_np: periods [[24, 168]], 20 series-windows, 0 fallbacks, 0 imputed, 146s, SQL 1.9395, MASE 2.3155
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'epf_np' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/epf_np/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:07:55 2026).
+[mstl] epf_np: periods [[24, 168]], 20 series-windows, 0 fallbacks, 0 imputed, 31s, SQL 1.2313, MASE 1.4956
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'proenfo_gfc14' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/proenfo_gfc14/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:08:01 2026).
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'proenfo_gfc14' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/proenfo_gfc14/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:08:01 2026).
+[autoets] proenfo_gfc14: periods [[24, 168]], 20 series-windows, 0 fallbacks, 0 imputed, 42s, SQL 0.9639, MASE 1.1372
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'proenfo_gfc14' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/proenfo_gfc14/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:08:01 2026).
+[mstl] proenfo_gfc14: periods [[24, 168]], 20 series-windows, 0 fallbacks, 0 imputed, 13s, SQL 0.8338, MASE 0.9718
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'solar_with_weather_1H' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/solar_with_weather_1H/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:08:09 2026).
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'solar_with_weather_1H' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/solar_with_weather_1H/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:08:09 2026).
+[autoets] solar_with_weather_1H: periods [[24, 168]], 20 series-windows, 0 fallbacks, 0 imputed, 40s, SQL 2.1215, MASE 2.2682
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'solar_with_weather_1H' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/solar_with_weather_1H/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:08:09 2026).
+[mstl] solar_with_weather_1H: periods [[24, 168]], 20 series-windows, 0 fallbacks, 0 imputed, 29s, SQL 1.3304, MASE 1.3993
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'kdd_cup_2022_1D' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/kdd_cup_2022_1D/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:14:41 2026).
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'kdd_cup_2022_1D' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/kdd_cup_2022_1D/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:14:41 2026).
+[autoets] kdd_cup_2022_1D: periods [[7]], 1340 series-windows, 0 fallbacks, 1550 imputed, 14s, SQL 0.7510, MASE 0.9888
+Using the latest cached version of the dataset since autogluon/fev_datasets couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'kdd_cup_2022_1D' at <home>/.cache/huggingface/datasets/autogluon___fev_datasets/kdd_cup_2022_1D/0.0.0/d3e7e720f4158eab03ebcb021f1cce779cd92acc (last modified on Wed Dec 16 12:14:41 2026).
+[mstl] kdd_cup_2022_1D: periods [[7]], 1340 series-windows, 0 fallbacks, 1550 imputed, 4s, SQL 0.8162, MASE 1.0459
