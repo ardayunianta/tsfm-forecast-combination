@@ -1,0 +1,60 @@
+[{"stream_name":"stdout","time":5.021238268,"data":"+ pip install -q 'chronos-forecasting==3.0.0' 'fev==0.11.0' 'timestral @ git+https://github.com/mistralai/timestral.git@a534bdbd'\n"}
+,{"stream_name":"stdout","time":14.172295051,"data":"+ python -c \"import torch, transformers, chronos, fev; print('torch', torch.__version__, 'cuda', torch.version.cuda, 'gpus', [torch.cuda.get_device_name(i) for i in range(torch.cuda.device_count())], 'transformers', transformers.__version__)\"\n"}
+,{"stream_name":"stdout","time":46.948789198,"data":"torch 2.11.0+cu130 cuda 13.0 gpus ['Tesla T4', 'Tesla T4'] transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":50.557865992,"data":"+ nvidia-smi --query-gpu=name,memory.total --format=csv\n"}
+,{"stream_name":"stdout","time":50.588794092,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":50.588834033,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":50.588841084,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stderr","time":54.161767059,"data":"\rFetching 4 files:   0%|          | 0/4 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":57.767750093,"data":"\rFetching 4 files:  75%|███████▌  | 3/4 [00:00\u003c00:00, 22.55it/s]\rFetching 4 files: 100%|██████████| 4/4 [00:03\u003c00:00,  1.10it/s]\n"}
+,{"stream_name":"stdout","time":57.76783539,"data":"chronos-2: ready in 4s at /root/.cache/huggingface/hub/models--amazon--chronos-2/snapshots/29ec3766d36d6f73f0696f85560a422f50e8498c\n"}
+,{"stream_name":"stderr","time":64.33338515,"data":"\rFetching 5 files:   0%|          | 0/5 [00:00\u003c?, ?it/s]\rFetching 5 files: 100%|██████████| 5/5 [00:06\u003c00:00,  1.28s/it]\rFetching 5 files: 100%|██████████| 5/5 [00:06\u003c00:00,  1.28s/it]\n"}
+,{"stream_name":"stdout","time":64.333438178,"data":"chronos-3-base: ready in 7s at /root/.cache/huggingface/hub/models--amazon--chronos-3-base/snapshots/82143e8cca0640097599f53020829e66423e1f20\n"}
+,{"stream_name":"stderr","time":67.100613577,"data":"\rFetching 5 files:   0%|          | 0/5 [00:00\u003c?, ?it/s]\rFetching 5 files: 100%|██████████| 5/5 [00:02\u003c00:00,  1.84it/s]\rFetching 5 files: 100%|██████████| 5/5 [00:02\u003c00:00,  1.84it/s]\n"}
+,{"stream_name":"stdout","time":67.100687176,"data":"chronos-3-small: ready in 3s at /root/.cache/huggingface/hub/models--amazon--chronos-3-small/snapshots/807c03969daac1d7048aa2af2b7dadcee11d4747\n"}
+,{"stream_name":"stderr","time":72.56087496,"data":"\rFetching 6 files:   0%|          | 0/6 [00:00\u003c?, ?it/s]\rFetching 6 files: 100%|██████████| 6/6 [00:05\u003c00:00,  1.11it/s]\rFetching 6 files: 100%|██████████| 6/6 [00:05\u003c00:00,  1.11it/s]\n"}
+,{"stream_name":"stdout","time":72.56108438,"data":"timestral-209m: ready in 5s at /root/.cache/huggingface/hub/models--mistralai--Timestral-209M/snapshots/9874d252ab0aae16f7f7c999f98f98d6ad7d8365\n"}
+,{"stream_name":"stdout","time":73.238206839,"data":"[gpu0] GPU 0: cd /kaggle/working/gpu0 \u0026\u0026 python scripts/run_forecasts.py --model chronos-3-small --tasks epf_de --device cuda ; python scripts/run_forecasts.py --model chronos-3-base --tasks epf_de --device cuda\n"}
+,{"stream_name":"stdout","time":73.24355162,"data":"[gpu1] GPU 1: cd /kaggle/working/gpu1 \u0026\u0026 python scripts/run_forecasts.py --model timestral-209m --tasks epf_de --device cuda ; python scripts/run_forecasts.py --model chronos-2 --tasks epf_de --device cuda\n"}
+,{"stream_name":"stdout","time":133.244195977,"data":"1 min, finished: []\n"}
+,{"stream_name":"stdout","time":193.244490004,"data":"2 min, finished: ['gpu0', 'gpu1']\n"}
+,{"stream_name":"stdout","time":193.244558824,"data":"[gpu0] exit code 0\n"}
+,{"stream_name":"stdout","time":193.385365089,"data":"[gpu1] exit code 0\n"}
+,{"stream_name":"stdout","time":193.531474333,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":193.531499563,"data":"\n"}
+,{"stream_name":"stdout","time":193.53150316,"data":"Loading weights:   0%|          | 0/304 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":193.531506095,"data":"Loading weights:  59%|█████▉    | 179/304 [00:00\u003c00:00, 1787.79it/s]\n"}
+,{"stream_name":"stdout","time":193.531509191,"data":"Loading weights: 100%|██████████| 304/304 [00:00\u003c00:00, 1545.66it/s]\n"}
+,{"stream_name":"stdout","time":193.531511784,"data":"[chronos-3-small] loaded on cuda in 6.2s\n"}
+,{"stream_name":"stdout","time":193.531514164,"data":"[chronos-3-small] epf_de: 20 windows, inference 10.6s, wall 12.8s, SQL 0.4170 (published 0.4170)\n"}
+,{"stream_name":"stdout","time":193.531516673,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":193.531519073,"data":"\n"}
+,{"stream_name":"stdout","time":193.53152117,"data":"Loading weights:   0%|          | 0/544 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":193.531523858,"data":"Loading weights:  25%|██▌       | 136/544 [00:00\u003c00:00, 1344.08it/s]\n"}
+,{"stream_name":"stdout","time":193.531542357,"data":"Loading weights:  52%|█████▏    | 284/544 [00:00\u003c00:00, 1422.69it/s]\n"}
+,{"stream_name":"stdout","time":193.531546538,"data":"Loading weights:  79%|███████▊  | 428/544 [00:00\u003c00:00, 1407.21it/s]\n"}
+,{"stream_name":"stdout","time":193.531550805,"data":"Loading weights: 100%|██████████| 544/544 [00:00\u003c00:00, 1312.70it/s]\n"}
+,{"stream_name":"stdout","time":193.531554913,"data":"[chronos-3-base] loaded on cuda in 6.2s\n"}
+,{"stream_name":"stdout","time":193.53155833,"data":"[chronos-3-base] epf_de: 20 windows, inference 29.3s, wall 31.6s, SQL 0.4206 (published 0.4206)\n"}
+,{"stream_name":"stdout","time":193.531562467,"data":"\n"}
+,{"stream_name":"stdout","time":193.531565941,"data":"\n"}
+,{"stream_name":"stdout","time":193.531569114,"data":"Fetching 2 files:   0%|          | 0/2 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":193.531572756,"data":"Fetching 2 files: 100%|██████████| 2/2 [00:00\u003c00:00, 856.24it/s]\n"}
+,{"stream_name":"stdout","time":193.531576395,"data":"[timestral-209m] loaded on cuda in 2.7s\n"}
+,{"stream_name":"stdout","time":193.531579823,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":193.531583353,"data":"[timestral-209m] epf_de: 20 windows, inference 44.8s, wall 47.2s, SQL 0.4805 (published 0.4805)\n"}
+,{"stream_name":"stdout","time":193.531586766,"data":"\n"}
+,{"stream_name":"stdout","time":193.531589884,"data":"Loading weights:   0%|          | 0/170 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":193.531593254,"data":"Loading weights:  71%|███████   | 120/170 [00:00\u003c00:00, 1194.46it/s]\n"}
+,{"stream_name":"stdout","time":193.531596691,"data":"Loading weights: 100%|██████████| 170/170 [00:00\u003c00:00, 1204.52it/s]\n"}
+,{"stream_name":"stdout","time":193.531600247,"data":"[chronos-2] loaded on cuda in 5.7s\n"}
+,{"stream_name":"stdout","time":193.531603626,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":193.531621623,"data":"[chronos-2] epf_de: 20 windows, inference 3.7s, wall 5.8s, SQL 0.4911 (published 0.4911)\n"}
+,{"stream_name":"stdout","time":193.531624487,"data":"\n"}
+,{"stream_name":"stderr","time":195.530164619,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":195.530191458,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":195.751962541,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":195.751987211,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":196.489988318,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":197.441837053,"data":"[NbConvertApp] Writing 294356 bytes to __results__.html\n"}
+]

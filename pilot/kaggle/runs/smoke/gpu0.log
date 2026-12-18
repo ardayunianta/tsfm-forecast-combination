@@ -1,0 +1,16 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/304 [00:00<?, ?it/s]
+Loading weights:  59%|█████▉    | 179/304 [00:00<00:00, 1787.79it/s]
+Loading weights: 100%|██████████| 304/304 [00:00<00:00, 1545.66it/s]
+[chronos-3-small] loaded on cuda in 6.2s
+[chronos-3-small] epf_de: 20 windows, inference 10.6s, wall 12.8s, SQL 0.4170 (published 0.4170)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/544 [00:00<?, ?it/s]
+Loading weights:  25%|██▌       | 136/544 [00:00<00:00, 1344.08it/s]
+Loading weights:  52%|█████▏    | 284/544 [00:00<00:00, 1422.69it/s]
+Loading weights:  79%|███████▊  | 428/544 [00:00<00:00, 1407.21it/s]
+Loading weights: 100%|██████████| 544/544 [00:00<00:00, 1312.70it/s]
+[chronos-3-base] loaded on cuda in 6.2s
+[chronos-3-base] epf_de: 20 windows, inference 29.3s, wall 31.6s, SQL 0.4206 (published 0.4206)

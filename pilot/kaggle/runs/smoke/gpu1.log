@@ -1,0 +1,13 @@
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 856.24it/s]
+[timestral-209m] loaded on cuda in 2.7s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[timestral-209m] epf_de: 20 windows, inference 44.8s, wall 47.2s, SQL 0.4805 (published 0.4805)
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  71%|███████   | 120/170 [00:00<00:00, 1194.46it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1204.52it/s]
+[chronos-2] loaded on cuda in 5.7s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[chronos-2] epf_de: 20 windows, inference 3.7s, wall 5.8s, SQL 0.4911 (published 0.4911)
