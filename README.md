@@ -3,7 +3,7 @@
 Code, frozen analysis plans and result files for the paper
 
 > **Approximation and Estimation in Forecast Combination: When Can Smaller Time-Series Foundation Models Beat a
-> Larger One?** (under review)
+> Larger One?** Arda Yunianta, King Abdulaziz University (manuscript, 2026)
 
 The study asks whether a pool of three smaller zero-shot forecasting models beats one larger model of the same total
 size. The pool is Chronos-3 Small (155.6M parameters), Chronos-2 (119.5M) and Timestral-209M (209.3M), 484.4M
@@ -114,6 +114,22 @@ sh scripts/fetch_epftoolbox_forecasts.sh
 - **Data:** fev-bench tasks are used under the licences of their original datasets, listed on the fev-bench dataset
   cards.
 
+## Author
+
+Arda Yunianta, Faculty of Computing and Information Technology, King Abdulaziz University, Rabigh 21911, Saudi
+Arabia. E-mail: ardayunianta2@gmail.com. ORCID: [0000-0002-4732-1026](https://orcid.org/0000-0002-4732-1026).
+
 ## Citation
 
-Please cite the paper once it is published; the reference will be added here.
+The paper is not yet published. Until it is, please cite it as a manuscript; the published reference will replace
+this entry.
+
+```bibtex
+@unpublished{yunianta2026approximation,
+  author = {Yunianta, Arda},
+  title  = {Approximation and Estimation in Forecast Combination: When Can Smaller Time-Series Foundation
+            Models Beat a Larger One?},
+  note   = {Manuscript. Code and results: https://github.com/ardayunianta/tsfm-forecast-combination},
+  year   = {2026}
+}
+```
