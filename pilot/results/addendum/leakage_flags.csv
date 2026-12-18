@@ -1,0 +1,305 @@
+model_name,task_name,trained_on_this_dataset
+CatBoost,entsoe_15T,False
+CatBoost,entsoe_1H,False
+CatBoost,entsoe_30T,False
+CatBoost,epf_be,False
+CatBoost,epf_de,False
+CatBoost,epf_fr,False
+CatBoost,epf_np,False
+CatBoost,epf_pjm,False
+CatBoost,kdd_cup_2022_10T,False
+CatBoost,kdd_cup_2022_1D,False
+CatBoost,kdd_cup_2022_30T,False
+CatBoost,proenfo_gfc12,False
+CatBoost,proenfo_gfc14,False
+CatBoost,proenfo_gfc17,False
+CatBoost,solar_with_weather_15T,False
+CatBoost,solar_with_weather_1H,False
+CatBoost,uci_air_quality_1D,False
+CatBoost,uci_air_quality_1H,False
+Chronos-2,entsoe_15T,False
+Chronos-2,entsoe_1H,False
+Chronos-2,entsoe_30T,False
+Chronos-2,epf_be,False
+Chronos-2,epf_de,False
+Chronos-2,epf_fr,False
+Chronos-2,epf_np,False
+Chronos-2,epf_pjm,False
+Chronos-2,kdd_cup_2022_10T,False
+Chronos-2,kdd_cup_2022_1D,False
+Chronos-2,kdd_cup_2022_30T,False
+Chronos-2,proenfo_gfc12,False
+Chronos-2,proenfo_gfc14,False
+Chronos-2,proenfo_gfc17,False
+Chronos-2,solar_with_weather_15T,False
+Chronos-2,solar_with_weather_1H,False
+Chronos-2,uci_air_quality_1D,False
+Chronos-2,uci_air_quality_1H,False
+Chronos-3 (Base),entsoe_15T,False
+Chronos-3 (Base),entsoe_1H,False
+Chronos-3 (Base),entsoe_30T,False
+Chronos-3 (Base),epf_be,False
+Chronos-3 (Base),epf_de,False
+Chronos-3 (Base),epf_fr,False
+Chronos-3 (Base),epf_np,False
+Chronos-3 (Base),epf_pjm,False
+Chronos-3 (Base),kdd_cup_2022_10T,False
+Chronos-3 (Base),kdd_cup_2022_1D,False
+Chronos-3 (Base),kdd_cup_2022_30T,False
+Chronos-3 (Base),proenfo_gfc12,False
+Chronos-3 (Base),proenfo_gfc14,False
+Chronos-3 (Base),proenfo_gfc17,False
+Chronos-3 (Base),solar_with_weather_15T,False
+Chronos-3 (Base),solar_with_weather_1H,False
+Chronos-3 (Base),uci_air_quality_1D,False
+Chronos-3 (Base),uci_air_quality_1H,False
+Chronos-3 (Large),entsoe_15T,False
+Chronos-3 (Large),entsoe_1H,False
+Chronos-3 (Large),entsoe_30T,False
+Chronos-3 (Large),epf_be,False
+Chronos-3 (Large),epf_de,False
+Chronos-3 (Large),epf_fr,False
+Chronos-3 (Large),epf_np,False
+Chronos-3 (Large),epf_pjm,False
+Chronos-3 (Large),kdd_cup_2022_10T,False
+Chronos-3 (Large),kdd_cup_2022_1D,False
+Chronos-3 (Large),kdd_cup_2022_30T,False
+Chronos-3 (Large),proenfo_gfc12,False
+Chronos-3 (Large),proenfo_gfc14,False
+Chronos-3 (Large),proenfo_gfc17,False
+Chronos-3 (Large),solar_with_weather_15T,False
+Chronos-3 (Large),solar_with_weather_1H,False
+Chronos-3 (Large),uci_air_quality_1D,False
+Chronos-3 (Large),uci_air_quality_1H,False
+Chronos-3 (Mini),entsoe_15T,False
+Chronos-3 (Mini),entsoe_1H,False
+Chronos-3 (Mini),entsoe_30T,False
+Chronos-3 (Mini),epf_be,False
+Chronos-3 (Mini),epf_de,False
+Chronos-3 (Mini),epf_fr,False
+Chronos-3 (Mini),epf_np,False
+Chronos-3 (Mini),epf_pjm,False
+Chronos-3 (Mini),kdd_cup_2022_10T,False
+Chronos-3 (Mini),kdd_cup_2022_1D,False
+Chronos-3 (Mini),kdd_cup_2022_30T,False
+Chronos-3 (Mini),proenfo_gfc12,False
+Chronos-3 (Mini),proenfo_gfc14,False
+Chronos-3 (Mini),proenfo_gfc17,False
+Chronos-3 (Mini),solar_with_weather_15T,False
+Chronos-3 (Mini),solar_with_weather_1H,False
+Chronos-3 (Mini),uci_air_quality_1D,False
+Chronos-3 (Mini),uci_air_quality_1H,False
+Chronos-3 (Small),entsoe_15T,False
+Chronos-3 (Small),entsoe_1H,False
+Chronos-3 (Small),entsoe_30T,False
+Chronos-3 (Small),epf_be,False
+Chronos-3 (Small),epf_de,False
+Chronos-3 (Small),epf_fr,False
+Chronos-3 (Small),epf_np,False
+Chronos-3 (Small),epf_pjm,False
+Chronos-3 (Small),kdd_cup_2022_10T,False
+Chronos-3 (Small),kdd_cup_2022_1D,False
+Chronos-3 (Small),kdd_cup_2022_30T,False
+Chronos-3 (Small),proenfo_gfc12,False
+Chronos-3 (Small),proenfo_gfc14,False
+Chronos-3 (Small),proenfo_gfc17,False
+Chronos-3 (Small),solar_with_weather_15T,False
+Chronos-3 (Small),solar_with_weather_1H,False
+Chronos-3 (Small),uci_air_quality_1D,False
+Chronos-3 (Small),uci_air_quality_1H,False
+Chronos-3 (Tiny),entsoe_15T,False
+Chronos-3 (Tiny),entsoe_1H,False
+Chronos-3 (Tiny),entsoe_30T,False
+Chronos-3 (Tiny),epf_be,False
+Chronos-3 (Tiny),epf_de,False
+Chronos-3 (Tiny),epf_fr,False
+Chronos-3 (Tiny),epf_np,False
+Chronos-3 (Tiny),epf_pjm,False
+Chronos-3 (Tiny),kdd_cup_2022_10T,False
+Chronos-3 (Tiny),kdd_cup_2022_1D,False
+Chronos-3 (Tiny),kdd_cup_2022_30T,False
+Chronos-3 (Tiny),proenfo_gfc12,False
+Chronos-3 (Tiny),proenfo_gfc14,False
+Chronos-3 (Tiny),proenfo_gfc17,False
+Chronos-3 (Tiny),solar_with_weather_15T,False
+Chronos-3 (Tiny),solar_with_weather_1H,False
+Chronos-3 (Tiny),uci_air_quality_1D,False
+Chronos-3 (Tiny),uci_air_quality_1H,False
+DeepAR,entsoe_1H,False
+DeepAR,entsoe_30T,False
+DeepAR,epf_be,False
+DeepAR,epf_de,False
+DeepAR,epf_fr,False
+DeepAR,epf_np,False
+DeepAR,epf_pjm,False
+DeepAR,kdd_cup_2022_10T,False
+DeepAR,kdd_cup_2022_1D,False
+DeepAR,kdd_cup_2022_30T,False
+DeepAR,proenfo_gfc12,False
+DeepAR,proenfo_gfc14,False
+DeepAR,proenfo_gfc17,False
+DeepAR,solar_with_weather_1H,False
+DeepAR,uci_air_quality_1D,False
+DeepAR,uci_air_quality_1H,False
+LightGBM,entsoe_15T,False
+LightGBM,entsoe_1H,False
+LightGBM,entsoe_30T,False
+LightGBM,epf_be,False
+LightGBM,epf_de,False
+LightGBM,epf_fr,False
+LightGBM,epf_np,False
+LightGBM,epf_pjm,False
+LightGBM,kdd_cup_2022_10T,False
+LightGBM,kdd_cup_2022_1D,False
+LightGBM,kdd_cup_2022_30T,False
+LightGBM,proenfo_gfc12,False
+LightGBM,proenfo_gfc14,False
+LightGBM,proenfo_gfc17,False
+LightGBM,solar_with_weather_15T,False
+LightGBM,solar_with_weather_1H,False
+LightGBM,uci_air_quality_1D,False
+LightGBM,uci_air_quality_1H,False
+PatchTST,entsoe_15T,False
+PatchTST,entsoe_1H,False
+PatchTST,entsoe_30T,False
+PatchTST,epf_be,False
+PatchTST,epf_de,False
+PatchTST,epf_fr,False
+PatchTST,epf_np,False
+PatchTST,epf_pjm,False
+PatchTST,kdd_cup_2022_10T,False
+PatchTST,kdd_cup_2022_1D,False
+PatchTST,kdd_cup_2022_30T,False
+PatchTST,proenfo_gfc12,False
+PatchTST,proenfo_gfc14,False
+PatchTST,proenfo_gfc17,False
+PatchTST,solar_with_weather_15T,False
+PatchTST,solar_with_weather_1H,False
+PatchTST,uci_air_quality_1D,False
+PatchTST,uci_air_quality_1H,False
+Seasonal Naive,entsoe_15T,False
+Seasonal Naive,entsoe_1H,False
+Seasonal Naive,entsoe_30T,False
+Seasonal Naive,epf_be,False
+Seasonal Naive,epf_de,False
+Seasonal Naive,epf_fr,False
+Seasonal Naive,epf_np,False
+Seasonal Naive,epf_pjm,False
+Seasonal Naive,kdd_cup_2022_10T,False
+Seasonal Naive,kdd_cup_2022_1D,False
+Seasonal Naive,kdd_cup_2022_30T,False
+Seasonal Naive,proenfo_gfc12,False
+Seasonal Naive,proenfo_gfc14,False
+Seasonal Naive,proenfo_gfc17,False
+Seasonal Naive,solar_with_weather_15T,False
+Seasonal Naive,solar_with_weather_1H,False
+Seasonal Naive,uci_air_quality_1D,False
+Seasonal Naive,uci_air_quality_1H,False
+TFT,entsoe_15T,False
+TFT,entsoe_1H,False
+TFT,entsoe_30T,False
+TFT,epf_be,False
+TFT,epf_de,False
+TFT,epf_fr,False
+TFT,epf_np,False
+TFT,epf_pjm,False
+TFT,kdd_cup_2022_10T,False
+TFT,kdd_cup_2022_1D,False
+TFT,kdd_cup_2022_30T,False
+TFT,proenfo_gfc12,False
+TFT,proenfo_gfc14,False
+TFT,proenfo_gfc17,False
+TFT,solar_with_weather_15T,False
+TFT,solar_with_weather_1H,False
+TFT,uci_air_quality_1D,False
+TFT,uci_air_quality_1H,False
+TabPFN-TS-3,entsoe_15T,False
+TabPFN-TS-3,entsoe_1H,False
+TabPFN-TS-3,entsoe_30T,False
+TabPFN-TS-3,epf_be,False
+TabPFN-TS-3,epf_de,False
+TabPFN-TS-3,epf_fr,False
+TabPFN-TS-3,epf_np,False
+TabPFN-TS-3,epf_pjm,False
+TabPFN-TS-3,kdd_cup_2022_10T,False
+TabPFN-TS-3,kdd_cup_2022_1D,False
+TabPFN-TS-3,kdd_cup_2022_30T,False
+TabPFN-TS-3,proenfo_gfc12,False
+TabPFN-TS-3,proenfo_gfc14,False
+TabPFN-TS-3,proenfo_gfc17,False
+TabPFN-TS-3,solar_with_weather_15T,False
+TabPFN-TS-3,solar_with_weather_1H,False
+TabPFN-TS-3,uci_air_quality_1D,False
+TabPFN-TS-3,uci_air_quality_1H,False
+TiRex-2,entsoe_15T,False
+TiRex-2,entsoe_1H,False
+TiRex-2,entsoe_30T,False
+TiRex-2,epf_be,False
+TiRex-2,epf_de,False
+TiRex-2,epf_fr,False
+TiRex-2,epf_np,False
+TiRex-2,epf_pjm,False
+TiRex-2,kdd_cup_2022_10T,False
+TiRex-2,kdd_cup_2022_1D,False
+TiRex-2,kdd_cup_2022_30T,False
+TiRex-2,proenfo_gfc12,False
+TiRex-2,proenfo_gfc14,False
+TiRex-2,proenfo_gfc17,False
+TiRex-2,solar_with_weather_15T,False
+TiRex-2,solar_with_weather_1H,False
+TiRex-2,uci_air_quality_1D,False
+TiRex-2,uci_air_quality_1H,False
+TimesFM-2.5,entsoe_15T,False
+TimesFM-2.5,entsoe_1H,False
+TimesFM-2.5,entsoe_30T,False
+TimesFM-2.5,epf_be,False
+TimesFM-2.5,epf_de,False
+TimesFM-2.5,epf_fr,False
+TimesFM-2.5,epf_np,False
+TimesFM-2.5,epf_pjm,False
+TimesFM-2.5,kdd_cup_2022_10T,True
+TimesFM-2.5,kdd_cup_2022_1D,False
+TimesFM-2.5,kdd_cup_2022_30T,False
+TimesFM-2.5,proenfo_gfc12,True
+TimesFM-2.5,proenfo_gfc14,True
+TimesFM-2.5,proenfo_gfc17,True
+TimesFM-2.5,solar_with_weather_15T,False
+TimesFM-2.5,solar_with_weather_1H,False
+TimesFM-2.5,uci_air_quality_1D,False
+TimesFM-2.5,uci_air_quality_1H,False
+Timestral-209M,entsoe_15T,False
+Timestral-209M,entsoe_1H,False
+Timestral-209M,entsoe_30T,False
+Timestral-209M,epf_be,False
+Timestral-209M,epf_de,False
+Timestral-209M,epf_fr,False
+Timestral-209M,epf_np,False
+Timestral-209M,epf_pjm,False
+Timestral-209M,kdd_cup_2022_10T,False
+Timestral-209M,kdd_cup_2022_1D,False
+Timestral-209M,kdd_cup_2022_30T,False
+Timestral-209M,proenfo_gfc12,False
+Timestral-209M,proenfo_gfc14,False
+Timestral-209M,proenfo_gfc17,False
+Timestral-209M,solar_with_weather_15T,False
+Timestral-209M,solar_with_weather_1H,False
+Timestral-209M,uci_air_quality_1D,False
+Timestral-209M,uci_air_quality_1H,False
+Timestral-28M,entsoe_15T,False
+Timestral-28M,entsoe_1H,False
+Timestral-28M,entsoe_30T,False
+Timestral-28M,epf_be,False
+Timestral-28M,epf_de,False
+Timestral-28M,epf_fr,False
+Timestral-28M,epf_np,False
+Timestral-28M,epf_pjm,False
+Timestral-28M,kdd_cup_2022_10T,False
+Timestral-28M,kdd_cup_2022_1D,False
+Timestral-28M,kdd_cup_2022_30T,False
+Timestral-28M,proenfo_gfc12,False
+Timestral-28M,proenfo_gfc14,False
+Timestral-28M,proenfo_gfc17,False
+Timestral-28M,solar_with_weather_15T,False
+Timestral-28M,solar_with_weather_1H,False
+Timestral-28M,uci_air_quality_1D,False
+Timestral-28M,uci_air_quality_1H,False
