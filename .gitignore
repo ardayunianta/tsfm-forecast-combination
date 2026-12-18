@@ -1,0 +1,24 @@
+# Environments and caches
+.venv/
+.venv-stats/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# Forecast caches (about 1 GB; rebuilt by the scripts)
+pilot/cache/
+pilot/cache_addendum/
+pilot/cache_addendum_dev_pilot/
+pilot/results/cgdp_checks/stats/
+
+# Kaggle: credentials and run archives never go in the repository
+kaggle.json
+pilot/kaggle/.venv/
+pilot/kaggle/build/dataset/
+pilot/kaggle/build/kernel/kernel-metadata.json
+pilot/kaggle/runs/*/out_*.zip
+pilot/kaggle/runs/*/x_*/
+
+# Third-party files under the GNU AGPL v3 (fetched by scripts/fetch_epftoolbox_forecasts.sh)
+pilot/configs/epftoolbox_forecasts/*.csv
